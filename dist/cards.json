@@ -664,7 +664,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: дорога."
+    "imageContext": "Мотоциклисты едут по городской дороге."
   },
   {
     "id": "gentlemen-allow",
@@ -1019,7 +1019,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: наличные."
+    "imageContext": "В кадре лежат пачки наличных денег."
   },
   {
     "id": "gentlemen-accept",
@@ -1131,7 +1131,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: полиция."
+    "imageContext": "У автомобиля действует полицейский в защитной экипировке."
   },
   {
     "id": "gentlemen-argue",
@@ -1200,7 +1200,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Harry and Hermione support injured Ron",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: поддержка."
+    "imageContext": "Гарри и Гермиона поддерживают раненого Рона."
   },
   {
     "id": "gentlemen-danger",
@@ -4407,7 +4407,7 @@
     "imageTimeSeconds": 24.5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: пожилой."
+    "imageContext": "Перед камерой пожилой седобородый мужчина."
   },
   {
     "id": "gentlemen-establish",
@@ -5912,7 +5912,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Voldemort fires a curse",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: проклятие."
+    "imageContext": "Волан-де-Морт произносит заклинание и направляет палочку."
   },
   {
     "id": "gentlemen-musical",
@@ -6440,7 +6440,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "The magic chess match",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: шахматы."
+    "imageContext": "Перед героями стоят огромные шахматные фигуры."
   },
   {
     "id": "gentlemen-sock",
@@ -7197,7 +7197,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Hogwarts Express bound for school",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: пар."
+    "imageContext": "Паровоз выпускает клубы пара."
   },
   {
     "id": "gentlemen-palm",
@@ -7680,7 +7680,7 @@
     "imageTimeSeconds": 64.0,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: обучение."
+    "imageContext": "Учитель ведёт урок перед классом."
   },
   {
     "id": "gentlemen-announcement",
@@ -9627,7 +9627,7 @@
     "imageTimeSeconds": 44.0,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: голый."
+    "imageContext": "Мужчина сидит без рубашки."
   },
   {
     "id": "gentlemen-achievement",
@@ -10364,7 +10364,7 @@
     "imageTimeSeconds": 48.5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: промышленный."
+    "imageContext": "В кадре видна крупная электростанция."
   },
   {
     "id": "gentlemen-device",
@@ -10434,7 +10434,7 @@
     "imageTimeSeconds": 134.5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: электричество."
+    "imageContext": "Электрические установки светятся в лаборатории."
   },
   {
     "id": "gentlemen-dramatic",
@@ -12209,7 +12209,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Writing in Tom Riddle’s diary",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: дневник."
+    "imageContext": "На раскрытой странице дневника появляется запись."
   },
   {
     "id": "dark-impossible",
@@ -12636,7 +12636,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Lightning over Hogwarts from The Deathly Hallows: Part 1",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: молния."
+    "imageContext": "Над замком сверкает молния."
   },
   {
     "id": "dark-cave",
@@ -13324,7 +13324,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Harry with the Golden Snitch",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: золотой."
+    "imageContext": "Гарри держит золотой снитч."
   },
   {
     "id": "dark-force",
@@ -15441,15 +15441,18 @@
     "audioSource": "Wikimedia Commons / Wiktionary",
     "audioFile": "En-us-enormous.ogg",
     "audioAttribution": "https://commons.wikimedia.org/wiki/File:En-us-enormous.ogg",
-    "image": "assets/dark-cards/enormous.jpg",
-    "imageType": "series-photo",
-    "imageSource": "https://m.media-amazon.com/images/M/MV5BYjQyM2JlZDQtMDkyMy00NWJhLWE5MTMtNTM0ODA5ZjcyYjRhXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
-    "imageVerifiedForWord": false,
+    "image": "assets/potter-cards/creature.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/dragon-fire-at-gringotts/",
+    "imageVerifiedForWord": true,
     "audioCredit": "Dvortygirl",
     "audioLicense": "CC BY-SA 3.0",
     "audioLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "audioVerified": true,
-    "localAudioSource": "Samantha (macOS)"
+    "localAudioSource": "Samantha (macOS)",
+    "imageCaption": "Dragon fire at Gringotts",
+    "imageDeck": "potter",
+    "imageContext": "Огромный дракон занимает почти всё помещение."
   },
   {
     "id": "dark-depend",
@@ -15968,7 +15971,7 @@
     "localAudioSource": "Samantha (macOS)",
     "imageCaption": "Harry in the playground",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: детская площадка."
+    "imageContext": "За Гарри видны качели детской площадки."
   },
   {
     "id": "dark-roughly",
@@ -20921,7 +20924,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: ядерный."
+    "imageContext": "В кадре видна атомная электростанция."
   },
   {
     "id": "dark-sheer",
@@ -22288,7 +22291,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: финансовый."
+    "imageContext": "В кадре лежат пачки денег."
   },
   {
     "id": "dark-region",
@@ -22444,7 +22447,7 @@
     "audioVerified": true,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: электрический."
+    "imageContext": "В лаборатории работают электрические установки."
   },
   {
     "id": "dark-despair",
@@ -23514,7 +23517,7 @@
     "imageFilm": 4,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: пир."
+    "imageContext": "Гости едят за большим столом."
   },
   {
     "id": "potter-curious",
@@ -23948,7 +23951,7 @@
     "imageFilm": 4,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: бег."
+    "imageContext": "Человек бежит через лес."
   },
   {
     "id": "potter-law",
@@ -24648,7 +24651,7 @@
     "imageFilm": 1,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: мокрый."
+    "imageContext": "Герои промокли под сильным дождём."
   },
   {
     "id": "potter-unusual",
@@ -25277,7 +25280,7 @@
     "imageFilm": 7,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: жестокий."
+    "imageContext": "Человек наносит удар другому."
   },
   {
     "id": "potter-chain",
@@ -26679,7 +26682,7 @@
     "imageFilm": 1,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: песчаный."
+    "imageContext": "Вокруг дома простираются песчаные дюны."
   },
   {
     "id": "potter-burn",
@@ -26704,7 +26707,7 @@
     "imageFilm": 6,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: гореть."
+    "imageContext": "Помещение охвачено сильным огнём."
   },
   {
     "id": "potter-additional",
@@ -26826,7 +26829,7 @@
     "imageFilm": 5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: туман."
+    "imageContext": "Лес покрыт густым туманом."
   },
   {
     "id": "potter-silence",
@@ -28220,7 +28223,7 @@
     "imageFilm": 2,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: пение."
+    "imageContext": "Хор учеников поёт."
   },
   {
     "id": "potter-kingdom",
@@ -30957,7 +30960,7 @@
     "imageFilm": 4,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: беременная."
+    "imageContext": "В кадре стоит беременная женщина."
   },
   {
     "id": "potter-steady",
@@ -31534,7 +31537,7 @@
     "imageFilm": 4,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: механический."
+    "imageContext": "В кадре видны детали механизма."
   },
   {
     "id": "potter-protection",
@@ -31968,7 +31971,7 @@
     "imageFilm": 3,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "potter",
-    "imageContext": "Кадр показывает: декларация."
+    "imageContext": "На стене висит официальный указ."
   },
   {
     "id": "potter-expose",
@@ -32281,7 +32284,7 @@
     "imageFilm": 5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "dark",
-    "imageContext": "Кадр показывает: запястье."
+    "imageContext": "На запястье виден браслет."
   },
   {
     "id": "potter-delight",
@@ -33170,7 +33173,7 @@
     "imageFilm": 5,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: агрессивный."
+    "imageContext": "Человек наносит удар другому."
   },
   {
     "id": "potter-industry",
@@ -33411,7 +33414,7 @@
     "imageFilm": 8,
     "localAudioSource": "Samantha (macOS)",
     "imageDeck": "gentlemen",
-    "imageContext": "Кадр показывает: религиозный."
+    "imageContext": "Люди собрались в церкви."
   },
   {
     "id": "potter-conclusion",
