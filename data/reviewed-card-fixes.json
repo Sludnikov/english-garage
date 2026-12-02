@@ -1,0 +1,285 @@
+{
+  "dark-further": {
+    "image": "assets/reviewed-cards/dark-further.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYjQ1Y2MwMzItOTkyYi00MDFhLTg4YjgtMDg4MTNmYmJiMjRiXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 620",
+    "imageContext": "Тропа уходит дальше в лес.",
+    "imageVerifiedForWord": false,
+    "pos": "adverb",
+    "ru": "дальше; далее"
+  },
+  "dark-attitude": {
+    "image": "assets/reviewed-cards/dark-attitude.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BMjc2NGE5Y2UtNmEzNy00ZGMyLWFmZjQtMjA1NmI3ZDM2NGI3XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 51",
+    "imageContext": "Выражение лица героя передаёт его отношение к разговору.",
+    "imageVerifiedForWord": false
+  },
+  "dark-advantage": {
+    "image": "assets/reviewed-cards/dark-advantage.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BMjNkNmNhODUtZWExMi00ZjlmLTliYzctMjRjNjFkNTFjMjQzXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 686",
+    "imageContext": "Человек с оружием получил преимущество.",
+    "imageVerifiedForWord": false
+  },
+  "dark-ahead": {
+    "image": "assets/reviewed-cards/dark-ahead.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYTY3YmRiNjgtNmViZi00NGJhLTk2MDAtM2M0NjAxZjJiZTI0XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 738",
+    "imageContext": "Впереди на лесной дороге виден свет.",
+    "imageVerifiedForWord": false,
+    "pos": "adverb",
+    "ru": "впереди"
+  },
+  "dark-pile": {
+    "image": "assets/reviewed-cards/dark-pile.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BY2FkZTdlNTYtYThlZS00NzUwLWFhNjUtNmRhMjcwZTlmYjY1XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 240",
+    "imageContext": "На стене собрано множество бумажных карточек.",
+    "imageVerifiedForWord": false
+  },
+  "dark-toe": {
+    "image": "assets/reviewed-cards/dark-toe.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BOTAzNWZjNzktYWY0Yy00YzVmLWI1NTctZTYzYmFhMzZlNWY1XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 636",
+    "imageContext": "Носки ботинок стоят рядом с шаром.",
+    "imageVerifiedForWord": false,
+    "ru": "палец ноги; носок обуви"
+  },
+  "dark-depend": {
+    "image": "assets/reviewed-cards/dark-depend.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BZmZiNzg5MjktNjlmNi00N2IxLThhYWMtYjRiY2I4NjNlZDJjXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 515",
+    "imageContext": "Два героя держатся за руки и опираются друг на друга.",
+    "imageVerifiedForWord": false
+  },
+  "dark-blanket": {
+    "image": "assets/reviewed-cards/dark-blanket.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYTE2M2M0YjItZmI1Mi00ZmI1LWI5YzQtODAyZmZjY2RkMzM1XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 247",
+    "imageContext": "На кровати заметно одеяло.",
+    "imageVerifiedForWord": true
+  },
+  "dark-daylight": {
+    "image": "assets/reviewed-cards/dark-daylight.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYzU2ODNiNWItNmMyZC00ZGI1LWFmZGItNWRjNjE2N2VjYmM1XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 705",
+    "imageContext": "Герои разговаривают при дневном свете.",
+    "imageVerifiedForWord": false
+  },
+  "dark-pride": {
+    "image": "assets/reviewed-cards/dark-pride.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BN2NmNjc2MjAtYTJkOS00YzM4LTkxYmQtMzA4YThkYjIyODkxXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 688",
+    "imageContext": "Мать с гордостью обнимает детей.",
+    "imageVerifiedForWord": false
+  },
+  "dark-sailing": {
+    "image": "assets/reviewed-cards/dark-sailing.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BNWQ3ZDM4NjUtMDNjYi00ZTAyLWFmNDctZDJhZTg0YmQ1ZTc3XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 60",
+    "imageContext": "Герои сидят у озера; водная сцена служит ассоциацией с плаванием под парусом.",
+    "imageVerifiedForWord": false
+  },
+  "dark-strike": {
+    "image": "assets/reviewed-cards/dark-strike.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BOTgyMWM2MzctMDA1Ny00Y2ZiLThlOTgtMWQxYTc2YTE1OGIyXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 216",
+    "imageContext": "В кадре виден яркий удар электрического разряда.",
+    "imageVerifiedForWord": true,
+    "ru": "удар; забастовка"
+  },
+  "dark-traffic": {
+    "image": "assets/reviewed-cards/dark-traffic.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BZGMyYWRiMDUtNDlmYy00OGE0LTk4NzktY2FhMGJlZGE0ZWEyXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 65",
+    "imageContext": "На перекрёстке видны дорога и светофоры.",
+    "imageVerifiedForWord": false,
+    "ru": "дорожное движение"
+  },
+  "dark-nearly": {
+    "image": "assets/reviewed-cards/dark-nearly.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYmZiYTFmYjctNWM5Ni00NjMyLWJhNGUtOTBjYjAyMDZiNThiXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 265",
+    "imageContext": "Герои почти подошли к выходу из прохода.",
+    "imageVerifiedForWord": false
+  },
+  "dark-rent": {
+    "image": "assets/reviewed-cards/dark-rent.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYzE1YzliNjMtMDI2Ny00MmJhLThmOTQtMGViYjg5MGUyMzI3XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 538",
+    "imageContext": "Комната напоминает о жилье, которое можно снять.",
+    "imageVerifiedForWord": false
+  },
+  "dark-ham": {
+    "image": "assets/reviewed-cards/dark-ham.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYTIwY2MyYzgtNTdlOC00MTJlLWE2NzUtMTQzOWFjZWU4NDU1XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 681",
+    "imageContext": "Герои сидят за столом с едой.",
+    "imageVerifiedForWord": false
+  },
+  "dark-editor": {
+    "image": "assets/reviewed-cards/dark-editor.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BNDlhOTFiNTYtYmY5Yi00OTQ4LWEwNTQtNDk5Y2VmYTQ3YzAwXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 561",
+    "imageContext": "Герой держит лист для работы с текстом.",
+    "imageVerifiedForWord": false
+  },
+  "dark-somewhere": {
+    "image": "assets/reviewed-cards/dark-somewhere.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BMWU5MTI2MjMtZWE5ZC00YTQwLTkwNjAtNmQ4YjQ5NmQ4NDE3XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 739",
+    "imageContext": "Фигура находится где-то среди тёмного леса.",
+    "imageVerifiedForWord": false,
+    "pos": "adverb",
+    "ru": "где-то"
+  },
+  "dark-dead": {
+    "image": "assets/reviewed-cards/dark-dead.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BNjZiMjdhNWEtMTAzMi00ZmU2LTgxZTctYWQzYzNjZmQ2ZmFiXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 0",
+    "imageContext": "У постели лежит безжизненное тело.",
+    "imageVerifiedForWord": true,
+    "pos": "adjective",
+    "ru": "мёртвый"
+  },
+  "dark-trap": {
+    "image": "assets/reviewed-cards/dark-trap.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BM2E1MzBhYTctMzE2Zi00NDk0LTg5MWItYmRhNmM1MTAxODU0XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 703",
+    "imageContext": "Человек оказался за решёткой.",
+    "imageVerifiedForWord": true
+  },
+  "dark-include": {
+    "image": "assets/reviewed-cards/dark-include.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BMTIwOWZjYjUtMDY3NS00MjIwLWE2ZTMtMTU5MDRlNzJkMDZiXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 243",
+    "imageContext": "В разговор включены несколько человек.",
+    "imageVerifiedForWord": false
+  },
+  "dark-shade": {
+    "image": "assets/reviewed-cards/dark-shade.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYWM2NTJlYTAtZjRmZC00OTZjLTkwMjUtYjc5ZDZmZjg3MzA0XkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 351",
+    "imageContext": "Герой стоит в тени тёмной комнаты.",
+    "imageVerifiedForWord": false
+  },
+  "dark-slide": {
+    "image": "assets/reviewed-cards/dark-slide.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BMTg5MTM1MTg4MV5BMl5BanBnXkFtZTgwNjY1OTgyNDM@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 18",
+    "imageContext": "Героиня спускается по склону.",
+    "imageVerifiedForWord": false
+  },
+  "dark-belly": {
+    "image": "assets/reviewed-cards/dark-belly.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BYWMzYzg4OWUtMDYwOC00ODg1LWJhMmMtMzJiZmY5OGM4MmMzXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Dark (2017) IMDb gallery still 625",
+    "imageContext": "В кадре отчётливо виден живот беременной женщины.",
+    "imageVerifiedForWord": true
+  },
+  "dark-rush": {
+    "image": "assets/reviewed-cards/dark-rush.jpg",
+    "imageType": "series-photo",
+    "imageSource": "https://m.media-amazon.com/images/M/MV5BZGExMDRkMTgtN2VjNi00YjY3LTg1Y2QtYWRmMzY1NGYyMzEyXkEyXkFqcGc@._V1_QL75_UX1050_.jpg",
+    "imageCaption": "Person running through the Winden forest",
+    "imageContext": "Человек спешит через лес.",
+    "imageVerifiedForWord": true
+  },
+  "potter-given": {
+    "image": "assets/reviewed-cards/potter-given.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/harry-receives-his-wand/",
+    "imageCaption": "Harry receives his wand",
+    "imageContext": "Гарри получает данную ему волшебную палочку.",
+    "imageVerifiedForWord": true,
+    "pos": "adjective",
+    "ru": "данный; предоставленный"
+  },
+  "potter-roll": {
+    "image": "assets/reviewed-cards/potter-roll.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/ron-and-hermione-with-the-marauders-map/",
+    "imageCaption": "Ron and Hermione with the Marauder’s Map",
+    "imageContext": "Рон и Гермиона держат развёрнутую карту, которую можно свернуть.",
+    "imageVerifiedForWord": false,
+    "ru": "рулон; свёрток"
+  },
+  "potter-shape": {
+    "image": "assets/reviewed-cards/potter-shape.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/draco-and-the-paper-crane/",
+    "imageCaption": "Draco and the paper crane",
+    "imageContext": "Бумаге придали форму журавлика.",
+    "imageVerifiedForWord": true
+  },
+  "potter-belt": {
+    "image": "assets/reviewed-cards/potter-belt.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/rubeus-hagrid-philosophers-stone-portrait/",
+    "imageCaption": "Portrait of Rubeus Hagrid",
+    "imageContext": "На поясе Хагрида отчётливо виден широкий ремень.",
+    "imageVerifiedForWord": true
+  },
+  "potter-emergency": {
+    "image": "assets/reviewed-cards/potter-emergency.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/an-injured-trio-in-the-grounds/",
+    "imageCaption": "An injured trio in the grounds",
+    "imageContext": "Раненым героям нужна экстренная помощь.",
+    "imageVerifiedForWord": true
+  },
+  "potter-labor": {
+    "image": "assets/reviewed-cards/potter-labor.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/hermione-completing-homework/",
+    "imageCaption": "Hermione completing homework",
+    "imageContext": "Гермиона трудится над домашним заданием.",
+    "imageVerifiedForWord": true
+  },
+  "potter-mostly": {
+    "image": "assets/reviewed-cards/potter-mostly.jpg",
+    "imageType": "film-still",
+    "imageSource": "https://www.harrypotterfanzone.com/pictures/gryffindor-students-watch-the-goblet-of-fire/",
+    "imageCaption": "Gryffindor students watch the Goblet of Fire",
+    "imageContext": "На кадре собралась большая часть учеников Гриффиндора.",
+    "imageVerifiedForWord": false
+  },
+  "gentlemen-flea": {
+    "image": "assets/reviewed-cards/gentlemen-flea.jpg",
+    "imageType": "series-frame",
+    "imageSource": "https://fr.web.img2.acsta.net/pictures/23/11/22/12/10/5983840.jpg",
+    "imageCaption": "Dog beside Eddie at the estate",
+    "imageContext": "Пёс рядом с Эдди; животное помогает запомнить слово «блоха».",
+    "imageVerifiedForWord": false
+  },
+  "gentlemen-pacific": {
+    "pos": "adjective",
+    "ru": "мирный; спокойный",
+    "imageContext": "Герой спокойно отдыхает в кресле."
+  }
+}
