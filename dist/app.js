@@ -60,10 +60,10 @@
     const audioSource=$('audio-source');
     if(!current.audio){
       audioSource.removeAttribute('href');
-      audioSource.textContent='Произношение: аудиофайл приложения · en-US';
+      audioSource.textContent='Произношение: '+(current.localAudioSource||'локальный аудиофайл')+' · en-US';
     }else{
       audioSource.href=current.audioAttribution;
-      audioSource.textContent='Аудио в приложении · исходная запись: '+(current.audioCredit||'Wikimedia')+' · '+(current.audioLicense||'Commons')+' ↗';
+      audioSource.textContent='Основная озвучка: '+(current.localAudioSource||'аудиофайл приложения')+' · альтернативная запись: '+(current.audioCredit||'Wikimedia')+' · '+(current.audioLicense||'Commons')+' ↗';
     }
     $('card-audio-error').classList.add('hidden');
     $('image-context').textContent=current.imageContext||'';
@@ -108,10 +108,23 @@
   function showView(view){document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id===view));document.querySelectorAll('.bottom-nav button').forEach(e=>e.classList.toggle('active',e.dataset.view===view));if(view==='garage')renderGarage();if(view==='library')renderDecks();window.scrollTo(0,0);}
   function buy(id){const item=SHOP.find(i=>i.id===id);if(!item||state.owned.includes(id)||state.balance<item.price)return;state.balance-=item.price;state.owned.push(id);save();renderStats();renderGarage();$('scene-message').textContent=item.name+' добавлен в локацию';document.querySelector('.garage-scene').scrollIntoView({behavior:'smooth',block:'center'});}
   function rate(value){if(!current||!flipped)return;const now=new Date(),id=current.id,isNew=!state.schedule[id];const prior=isNew?FSRS.createEmptyCard(now):revived(state.schedule[id]);const result=fsrs.repeat(prior,now)[value];if(!result)return;state.schedule[id]=result.card;state.history.push({cardId:id,at:now.toISOString(),rating:value,due:result.card.due});if(isNew){const key=dayKey(now);state.newStarted[key]=(state.newStarted[key]||0)+1;}const rewardKey=id+':'+dayKey(now);if(!state.rewarded[rewardKey]){state.rewarded[rewardKey]=true;state.balance+=Math.round(10*(1+bonus()));}save();renderCard();}
-  async function playFile(url){
+  async function playFile(url,id){
     const audio=new Audio(url);
+    audio.preload='auto';
     activeAudio=audio;
-    try{await audio.play();return true;}catch(e){return false;}
+    return new Promise(resolve=>{
+      let settled=false,lastTime=0,lastProgress=performance.now();
+      const finish=ok=>{if(settled)return;settled=true;clearInterval(watchdog);audio.onended=audio.onerror=audio.onpause=null;if(activeAudio===audio)activeAudio=null;if(!ok)audio.pause();resolve(ok);};
+      const watchdog=setInterval(()=>{
+        if(id!==playbackId){finish(false);return;}
+        if(audio.currentTime>lastTime+.02){lastTime=audio.currentTime;lastProgress=performance.now();}
+        else if(performance.now()-lastProgress>1800)finish(false);
+      },300);
+      audio.onended=()=>finish(true);
+      audio.onerror=()=>finish(false);
+      audio.onpause=()=>{if(!audio.ended)finish(false);};
+      audio.play().catch(()=>finish(false));
+    });
   }
   function playVoice(card,id){
     if(!('speechSynthesis'in window)||!('SpeechSynthesisUtterance'in window)){
@@ -143,14 +156,14 @@
     if(activeAudio){activeAudio.pause();activeAudio=null;}
     if('speechSynthesis'in window)speechSynthesis.cancel();
     activeUtterance=null;
-    if(await playFile('assets/audio/'+card.id+'.m4a'))return;
+    if(await playFile('assets/audio/'+card.id+'.m4a',id))return;
     if(id!==playbackId)return;
-    if(card.audio&&await playFile(card.audio))return;
+    if(card.audio&&await playFile(card.audio,id))return;
     if(id===playbackId)playVoice(card,id);
   }
   async function exportProgress(){await saveQueue;const content=JSON.stringify(state,null,2),name='english-garage-progress-'+dayKey()+'.json',file=new File([content],name,{type:'application/json'});if(navigator.share&&navigator.canShare?.({files:[file]})){try{await navigator.share({files:[file],title:'English Garage — прогресс'});return;}catch(e){if(e.name==='AbortError')return;}}const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}
   async function importProgress(file){try{const parsed=JSON.parse(await file.text());if(parsed.version!==1||!parsed.schedule||!Array.isArray(parsed.owned)||!Array.isArray(parsed.history)||!parsed.rewarded||typeof parsed.balance!=='number'||parsed.balance<0)throw new Error('Неверный формат progress.json');for(const id of Object.keys(parsed.schedule))if(!byId.has(id))throw new Error('Файл содержит неизвестные карточки');state={...state,...parsed};state.settings={retention:.9,...state.settings};delete state.settings.dailyNewLimit;await save();renderCard();renderGarage();renderDecks();setStatus('Прогресс восстановлен и сохранён');}catch(e){setStatus('Не удалось импортировать: '+e.message,true);}}
-  async function start(){try{cards=await (await fetch('cards.json?v=21',{cache:'no-store'})).json();if(!Array.isArray(cards)||!cards.length)throw new Error('Карточки не загрузились');byId=new Map(cards.map(c=>[c.id,c]));if(byId.size!==cards.length)throw new Error('Найдены повторяющиеся ID карточек');const saved=await storage('read');if(saved){if(saved.version!==1)throw new Error('Неподдерживаемая версия progress.json');state={...state,...saved};state.settings={retention:.9,...state.settings};delete state.settings.dailyNewLimit;}setStatus('Прогресс хранится в OPFS · progress.json');renderCard();renderGarage();renderDecks();}catch(e){setStatus('Не удалось открыть данные: '+e.message,true);$('study-empty').classList.remove('hidden');$('flashcard').classList.add('hidden');$('flip-button').classList.add('hidden');}}
+  async function start(){try{cards=await (await fetch('cards.json?v=23',{cache:'no-store'})).json();if(!Array.isArray(cards)||!cards.length)throw new Error('Карточки не загрузились');byId=new Map(cards.map(c=>[c.id,c]));if(byId.size!==cards.length)throw new Error('Найдены повторяющиеся ID карточек');const saved=await storage('read');if(saved){if(saved.version!==1)throw new Error('Неподдерживаемая версия progress.json');state={...state,...saved};state.settings={retention:.9,...state.settings};delete state.settings.dailyNewLimit;}setStatus('Прогресс хранится в OPFS · progress.json');renderCard();renderGarage();renderDecks();}catch(e){setStatus('Не удалось открыть данные: '+e.message,true);$('study-empty').classList.remove('hidden');$('flashcard').classList.add('hidden');$('flip-button').classList.add('hidden');}}
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
   document.querySelectorAll('[data-deck]').forEach(b=>b.addEventListener('click',()=>{deck=b.dataset.deck;document.querySelectorAll('[data-deck]').forEach(x=>x.classList.toggle('selected',x===b));renderCard();}));
   document.querySelectorAll('[data-rating]').forEach(b=>b.addEventListener('click',()=>rate(Number(b.dataset.rating))));
